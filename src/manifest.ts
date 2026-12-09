@@ -35,7 +35,7 @@ export default defineManifest({
   ],
   permissions: ['storage', 'alarms', 'notifications'],
   host_permissions: [
-    'https://gamenews.up.railway.app/*',
+    'https://gamenews.duckdns.org/*',
     'https://store.steampowered.com/*',
     'https://steamcommunity.com/*',
     // Ingest Sentry (gamenotif-extension, région EU) — le service worker y poste

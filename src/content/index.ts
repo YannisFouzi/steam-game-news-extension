@@ -13,7 +13,7 @@
 // import/export turns it into an ES module, which crxjs then ships as a loader
 // importing extra chunks; keeping it self-contained ships it as one classic,
 // web-accessible content script. Hence the inlined constants and message shapes.
-const FEED_ORIGIN = 'https://gamenews.up.railway.app';
+const FEED_ORIGIN = 'https://gamenews.duckdns.org';
 const BUTTON_ID = 'game-news-nav-button';
 const OVERLAY_ID = 'game-news-overlay';
 const BELL_ID = 'game-news-follow-bell';
@@ -259,7 +259,7 @@ function toggleOverlay(): void {
   }
 }
 
-// The feed (railway origin) postMessages article clicks up to us. Open the Steam
+// The feed (backend origin) postMessages article clicks up to us. Open the Steam
 // article in the current tab, like the plugin opens it in Steam's Community tab.
 window.addEventListener('message', (event: MessageEvent) => {
   if (event.origin !== FEED_ORIGIN) {

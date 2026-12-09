@@ -1,4 +1,4 @@
-export const API_BASE = 'https://gamenews.up.railway.app';
+export const API_BASE = 'https://gamenews.duckdns.org';
 
 export const STORAGE_KEYS = {
   STEAM_ID: 'steamId',

@@ -10,7 +10,7 @@ Chrome MV3 extension that integrates **Game News** into the Steam website
   button: one click to follow / unfollow that game's news. Empty when not
   followed, **green** when followed. Shown whether or not you own the game.
 
-The same backend (`gamenews.up.railway.app`) and account (keyed by SteamID)
+The same backend (`gamenews.duckdns.org`) and account (keyed by SteamID)
 power the mobile app, the Millennium plugin and this extension.
 
 ## How it works
@@ -71,4 +71,4 @@ Reads / writes are public-by-SteamID against the Game News backend (the same
 accepted model as the Millennium plugin); sensitive actions (delete account,
 settings) require a real Steam OpenID session obtained via the worker popup.
 SteamID is public and the bell endpoints are idempotent and low-severity. See
-the privacy policy: <https://gamenews.up.railway.app/privacy>.
+the privacy policy: <https://gamenews.duckdns.org/privacy>.
